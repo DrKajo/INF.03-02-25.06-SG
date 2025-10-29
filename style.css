@@ -1,0 +1,72 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+
+aside{
+    width: 20%;
+    height: 610px;
+    float: left;
+}
+
+img{
+    width: 100%;
+    height: 610px;
+}
+
+header, footer, nav{
+    background-color: mediumpurple;
+    color: white;
+    width: 80%;
+    height: 50px;
+    text-align: center;
+    text-shadow: 4px 4px dimgray;
+    overflow: auto;
+
+}
+
+ul li   button{
+    float: right;
+    background-color: mediumpurple;
+    color: white;
+    height: 30px;
+    border: none;
+}
+
+ul{
+    margin-top: 40px;
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 70%;
+    font-size: 25px;
+    border: solid mediumpurple 2px;
+    list-style-type: none;
+}
+
+li{
+    padding: 10px;
+}
+
+
+li:hover{
+    background-color: lavender;
+}
+
+li:nth-child(even) {
+    background-color: #DDCADD;
+}
+
+main{
+    background-color: thistle;
+    width: 80%;
+    height: 450px;
+    overflow: auto;
+
+}
+
+nav{
+    padding-top: 10px;
+}
